@@ -34,7 +34,7 @@ const RankChangeModal: React.FC<RankChangeModalProps> = ({ notification, onClose
     const titleColor = isPromotion ? 'text-green-400' : 'text-red-500';
 
     return (
-        <div className={`fixed inset-0 bg-black/80 flex items-center justify-center z-[100] transition-opacity duration-300 ${animationState === 'in' ? 'opacity-100' : 'opacity-0'}`}>
+        <div className={`fixed inset-0 bg-black/80 flex items-center justify-center z-100 transition-opacity duration-300 ${animationState === 'in' ? 'opacity-100' : 'opacity-0'}`}>
             <div className={`relative w-full max-w-sm bg-slate-900 border-2 rounded-2xl p-8 text-center overflow-hidden animate-scale-in ${isPromotion ? 'border-green-500' : 'border-red-500'}`}
                 style={isPromotion ? {boxShadow: '0 0 30px rgba(74, 222, 128, 0.5)'} : {boxShadow: '0 0 30px rgba(239, 68, 68, 0.5)'}}>
                 

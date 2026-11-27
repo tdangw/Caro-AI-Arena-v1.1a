@@ -1,0 +1,225 @@
+{
+  "App.tsx": [
+    "components/AuthScreen.tsx",
+    "components/Inventory.tsx",
+    "components/MainMenu.tsx",
+    "components/Modal.tsx",
+    "components/OnlineLobby.tsx",
+    "components/RankChangeModal.tsx",
+    "components/Shop.tsx",
+    "components/game/GameScreen.tsx",
+    "components/game/VersusScreen.tsx",
+    "constants.tsx",
+    "context/AuthContext.tsx",
+    "context/GameStateContext.tsx",
+    "hooks/useSound.ts",
+    "services/onlineService.ts",
+    "types.ts"
+  ],
+  "components/AuthScreen.tsx": [
+    "components/Modal.tsx",
+    "firebaseConfig.ts",
+    "hooks/useSound.ts",
+    "services/onlineService.ts"
+  ],
+  "components/Cell.tsx": [
+    "types.ts"
+  ],
+  "components/GameStatus.tsx": [
+    "types.ts"
+  ],
+  "components/Header.tsx": [],
+  "components/Inventory.tsx": [
+    "components/inventory/LockerTab.tsx",
+    "constants.tsx",
+    "context/AuthContext.tsx",
+    "context/GameStateContext.tsx",
+    "hooks/useSound.ts",
+    "services/onlineService.ts",
+    "types.ts"
+  ],
+  "components/MainMenu.tsx": [
+    "components/Modal.tsx",
+    "components/game/GameModals.tsx",
+    "components/game/PveHistoryModal.tsx",
+    "constants.tsx",
+    "context/AuthContext.tsx",
+    "context/GameStateContext.tsx",
+    "hooks/useSound.ts",
+    "types.ts"
+  ],
+  "components/Modal.tsx": [],
+  "components/OnlineLobby.tsx": [
+    "components/Modal.tsx",
+    "components/chat/ChatBox.tsx",
+    "components/friends/FriendsManager.tsx",
+    "components/game/GameModals.tsx",
+    "components/game/GameReviewModal.tsx",
+    "constants.tsx",
+    "context/AuthContext.tsx",
+    "context/GameStateContext.tsx",
+    "hooks/useSound.ts",
+    "services/onlineService.ts",
+    "types.ts"
+  ],
+  "components/RankChangeModal.tsx": [
+    "components/Modal.tsx",
+    "hooks/useSound.ts",
+    "types.ts"
+  ],
+  "components/Shop.tsx": [
+    "components/Modal.tsx",
+    "components/inventory/GiftHistoryTab.tsx",
+    "components/inventory/PurchaseHistoryTab.tsx",
+    "constants.tsx",
+    "context/AuthContext.tsx",
+    "context/GameStateContext.tsx",
+    "hooks/useSound.ts",
+    "services/onlineService.ts",
+    "types.ts"
+  ],
+  "components/chat/ChatBox.tsx": [
+    "constants.tsx",
+    "hooks/useSound.ts",
+    "services/onlineService.ts",
+    "types.ts"
+  ],
+  "components/friends/FriendsManager.tsx": [
+    "components/Modal.tsx",
+    "constants.tsx",
+    "context/AuthContext.tsx",
+    "context/GameStateContext.tsx",
+    "hooks/useSound.ts",
+    "services/onlineService.ts",
+    "types.ts"
+  ],
+  "components/game/ChatBubbleAnimation.tsx": [],
+  "components/game/Emote.tsx": [],
+  "components/game/FirstMoveAnimation.tsx": [
+    "hooks/useSound.ts",
+    "types.ts"
+  ],
+  "components/game/GameBoard.tsx": [
+    "types.ts"
+  ],
+  "components/game/GameModals.tsx": [
+    "components/Modal.tsx",
+    "constants.tsx",
+    "context/AuthContext.tsx",
+    "context/GameStateContext.tsx",
+    "hooks/useSound.ts"
+  ],
+  "components/game/GameOverScreen.tsx": [],
+  "components/game/GameReviewModal.tsx": [
+    "components/Modal.tsx",
+    "constants.tsx",
+    "services/onlineService.ts",
+    "types.ts"
+  ],
+  "components/game/GameScreen.tsx": [
+    "components/chat/ChatBox.tsx",
+    "components/game/ChatBubbleAnimation.tsx",
+    "components/game/Emote.tsx",
+    "components/game/FirstMoveAnimation.tsx",
+    "components/game/GameBoard.tsx",
+    "components/game/GameModals.tsx",
+    "components/game/GameOverScreen.tsx",
+    "components/game/PlayerInfo.tsx",
+    "components/game/SmoothTimerBar.tsx",
+    "constants.tsx",
+    "context/AuthContext.tsx",
+    "context/GameStateContext.tsx",
+    "hooks/useGameLogic.ts",
+    "hooks/useOnlineGame.ts",
+    "hooks/useSound.ts",
+    "services/aiService.ts",
+    "services/onlineService.ts",
+    "services/openingBook.ts",
+    "types.ts"
+  ],
+  "components/game/PlayerInfo.tsx": [
+    "constants.tsx",
+    "types.ts"
+  ],
+  "components/game/PveHistoryModal.tsx": [
+    "components/Modal.tsx",
+    "components/game/GameReviewModal.tsx",
+    "constants.tsx",
+    "context/GameStateContext.tsx",
+    "hooks/useSound.ts",
+    "services/onlineService.ts",
+    "types.ts"
+  ],
+  "components/game/SmoothTimerBar.tsx": [
+    "types.ts"
+  ],
+  "components/game/VersusScreen.tsx": [
+    "types.ts"
+  ],
+  "components/inventory/GiftHistoryTab.tsx": [
+    "constants.tsx",
+    "context/AuthContext.tsx",
+    "services/onlineService.ts",
+    "types.ts"
+  ],
+  "components/inventory/LockerTab.tsx": [
+    "constants.tsx",
+    "hooks/useSound.ts",
+    "types.ts"
+  ],
+  "components/inventory/PurchaseHistoryTab.tsx": [
+    "constants.tsx",
+    "context/AuthContext.tsx",
+    "context/GameStateContext.tsx",
+    "services/onlineService.ts",
+    "types.ts"
+  ],
+  "constants.tsx": [
+    "types.ts"
+  ],
+  "context/AuthContext.tsx": [
+    "firebaseConfig.ts",
+    "services/onlineService.ts"
+  ],
+  "context/GameStateContext.tsx": [
+    "constants.tsx",
+    "context/AuthContext.tsx",
+    "firebaseConfig.ts",
+    "services/onlineService.ts",
+    "types.ts"
+  ],
+  "firebaseConfig.ts": [],
+  "hooks/useGameLogic.ts": [
+    "constants.tsx",
+    "types.ts"
+  ],
+  "hooks/useOnlineGame.ts": [
+    "constants.tsx",
+    "services/onlineService.ts",
+    "types.ts"
+  ],
+  "hooks/useSound.ts": [
+    "context/GameStateContext.tsx"
+  ],
+  "index.css": [],
+  "index.tsx": [
+    "App.tsx",
+    "index.css"
+  ],
+  "services/aiService.ts": [
+    "constants.tsx",
+    "services/openingBook.ts",
+    "types.ts"
+  ],
+  "services/onlineService.ts": [
+    "constants.tsx",
+    "firebaseConfig.ts",
+    "types.ts"
+  ],
+  "services/openingBook.ts": [
+    "types.ts"
+  ],
+  "types.ts": [],
+  "vite-env.d.ts": [],
+  "vite.config.ts": []
+}

@@ -164,7 +164,7 @@ const GameOverScreen: React.FC<GameOverScreenProps> = ({show, winner, timedOutPl
 
                         <div className="relative pt-4">
                             {didLevelUp && (animationStage === 'levelUp' || animationStage === 'done') && (
-                                <div className="absolute top-[-1rem] left-1/2 -translate-x-1/2 pointer-events-none">
+                                <div className="absolute -top-4 left-1/2 -translate-x-1/2 pointer-events-none">
                                     <span className="text-sm font-bold text-yellow-200 animate-level-up-pop-and-glow">LEVEL UP!</span>
                                 </div>
                             )}
